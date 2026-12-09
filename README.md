@@ -106,5 +106,5 @@ URL produksi diatur di `lib/config.dart` ke PWS. Build release selalu memakai PW
 - **Repositori Django (backend):** https://github.com/pbp-kelompok-a6/Slow-Fashion-Conscious-Shopping
 - **Deployment web (PWS):** https://naurah-claradinda-lapakaian.pws.cs.ui.ac.id/
 - **Desain Figma:** https://www.figma.com/design/kYuHhSBpmqhh0wkD6b6EmD/LaPAKAIAN--Copy-?node-id=0-1&p=f&t=5glAVt0DNjdGUWlY-0
-- **Unduh APK:** [Instal LaPAKAIAN dari Bitrise](https://app.bitrise.io/installable-artifacts/83082e63-435d-4d11-859a-b321472eba1e/public-install-page/ad54b7b8e78e103b4325c8e4b13bef5e)
+- **Unduh APK:** [Instal LaPAKAIAN dari Bitrise](https://app.bitrise.io/installable-artifacts/e8772e17-b59e-4a46-958e-11f385389b20/public-install-page/fe01a9abdc5fd42da162110a33f0829c)
 - **Video promosi (bonus):** [Tonton video di Google Drive](https://drive.google.com/file/d/1FJGZG9SaCm54lTSEw6cz4D9I0G7f0I3A/view?usp=sharing)
