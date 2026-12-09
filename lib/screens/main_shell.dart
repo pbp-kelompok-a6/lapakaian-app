@@ -8,6 +8,7 @@ import 'catalog.dart';
 import 'home.dart';
 import 'login.dart';
 import 'my_listings.dart';
+import 'wishlist.dart';
 import 'profile.dart';
 import 'store_profile.dart';
 
@@ -21,6 +22,7 @@ class _MainShellState extends State<MainShell> {
   String? _category;
   int _index = 0;
   int _profileVersion = 0;
+  int _wishlistVersion = 0;
 
   Future<void> _login() async {
     await Navigator.of(context)
@@ -52,10 +54,7 @@ class _MainShellState extends State<MainShell> {
             )
           : _LoginPrompt(title: 'Listing', onLogin: _login),
       loggedIn
-          ? const _Placeholder(
-              title: 'Wishlist',
-              note: 'Dikerjakan di modul Katalog & Wishlist.',
-            )
+          ? WishlistPage(key: ValueKey(_wishlistVersion))
           : _LoginPrompt(title: 'Wishlist', onLogin: _login),
       loggedIn
           ? ProfilePage(
@@ -74,6 +73,7 @@ class _MainShellState extends State<MainShell> {
         indicatorColor: AppColors.border,
         onDestinationSelected: (i) => setState(() {
           _index = i;
+          if (i == 3) _wishlistVersion++;
           if (i == 4) _profileVersion++;
         }),
         destinations: const [
@@ -108,29 +108,6 @@ class _MainShellState extends State<MainShell> {
             label: 'Toko',
 ),
         ],
-      ),
-    );
-  }
-}
-
-class _Placeholder extends StatelessWidget {
-  final String title;
-  final String note;
-  const _Placeholder({required this.title, required this.note});
-
-  @override
-  Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(title: const Logo(), backgroundColor: Colors.transparent),
-      body: Center(
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          children: [
-            Text(title, style: Theme.of(context).textTheme.headlineMedium),
-            const SizedBox(height: 8),
-            Text(note, style: const TextStyle(color: AppColors.muted)),
-          ],
-        ),
       ),
     );
   }
